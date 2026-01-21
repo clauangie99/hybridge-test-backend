@@ -1,0 +1,46 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno dotenv
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+
+# Cache y temporales
+*.log
+.tmp
+.cache
+.parcel-cache
+
+# Nodemon
+.nodemon*
+
+# Build (por si después agregas frontend)
+dist/
+build/
+
+#Yarn integrity file
+.yarn-integrity
+
+#Nuxt.js build
+.nuxt
+dist
+
+#Gatsby file
+.cache/
+
+.temp
+.docusaurus
+.serverless/
+.fusebox/
+.dynamodb/
